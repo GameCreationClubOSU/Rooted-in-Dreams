@@ -1,0 +1,33 @@
+﻿I'm sorry, but an uncaught exception occurred.
+
+While running game code:
+  File "game/script.rpy", line 139, in script
+    scene bg black with Shake((0, 0, 0, 0), 3.0, dist=30)
+  File "game/script.rpy", line 139, in <module>
+    scene bg black with Shake((0, 0, 0, 0), 3.0, dist=30)
+                        ^^^^^                            
+NameError: name 'Shake' is not defined
+
+-- Full Traceback ------------------------------------------------------------
+
+Traceback (most recent call last):
+  File "game/script.rpy", line 139, in script
+    scene bg black with Shake((0, 0, 0, 0), 3.0, dist=30)
+  File "renpy/ast.py", line 1577, in execute
+    paired = renpy.python.py_eval(self.paired)
+             ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "renpy/python.py", line 1292, in py_eval
+    return py_eval_bytecode(code, globals, locals)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "renpy/python.py", line 1285, in py_eval_bytecode
+    return eval(bytecode, globals, locals)
+           ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "game/script.rpy", line 139, in <module>
+    scene bg black with Shake((0, 0, 0, 0), 3.0, dist=30)
+                        ^^^^^                            
+NameError: name 'Shake' is not defined
+
+Windows-11-10.0.26100-SP0 AMD64
+Ren'Py 8.4.1.25072401
+The Question 7.0
+Fri Oct 17 20:27:31 2025
